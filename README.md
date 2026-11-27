@@ -14,8 +14,8 @@
 
 <table align="center">
   <tr>
-    <td align="center"><img src="assets/redbull-basement.svg" width="440" alt="Red Bull Basement World Finalist 2026"></td>
-    <td align="center"><img src="assets/nasa-space-apps.svg" width="440" alt="NASA Space Apps Challenge World Finalist 2024"></td>
+    <td align="center"><img src="redbull-basement.svg" width="440" alt="Red Bull Basement World Finalist 2026"></td>
+    <td align="center"><img src="nasa-space-apps.svg" width="440" alt="NASA Space Apps Challenge World Finalist 2024"></td>
   </tr>
 </table>
 
