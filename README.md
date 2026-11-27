@@ -1,41 +1,73 @@
-<h1 align="center">Hi there, I'm Arthur 👋</h1>
-<h3 align="center">Aspiring AI/ML Engineer | Software Engineering Student</h3>
+<div align="center">
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=2E9EF7&center=true&vCenter=true&width=650&lines=Building+the+future;Computer+Vision+%7C+Deep+Learning+%7C+Applied+AI;Astana+IT+University+%F0%9F%87%B0%F0%9F%87%BF" alt="Typing SVG" />
-</p>
+# Hi there, I'm Arthur 👋
 
-🚀 About Me
+### Junior ML/AI Engineer · Software Engineering Student
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1200&color=3AA0FF&center=true&vCenter=true&width=640&lines=Computer+Vision+%7C+Deep+Learning;Building+AI+products+from+Astana;AI+for+aerospace+and+real-world+problems" alt="Typing animation" />
+
+</div>
+
+<br>
+
+## 🏆 Recognition
+
+<table align="center">
+  <tr>
+    <td align="center"><img src="assets/redbull-basement.svg" width="440" alt="Red Bull Basement World Finalist 2026"></td>
+    <td align="center"><img src="assets/nasa-space-apps.svg" width="440" alt="NASA Space Apps Challenge World Finalist 2024"></td>
+  </tr>
+</table>
+
+## 🚀 About Me
+
 - 🎓 Software Engineering student at Astana IT University, Astana, Kazakhstan
-- 🧠 Interested in AI/ML, Computer Vision, and Deep Learning
-- 🛠️ Building practical projects to develop my machine learning and software engineering skills
-- 🏆 Red Bull Basement World Finalist 2026 · NASA Space Apps Challenge World Finalist 2024
-- 🛰️ Interested in applying AI to challenging real-world problems, including aerospace and space technology
-🧰 Tech Stack
-<p align="left">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch"/>
-  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow"/>
-  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" alt="OpenCV"/>
-  <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React"/>
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"/>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
-  <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" alt="Figma"/>
-</p>
+- 🧠 Junior ML/AI engineer working with Computer Vision and Deep Learning
+- 🛠️ Shipping practical projects that combine machine learning and solid software engineering
+- 🛰️ Applying AI to hard real-world problems, including aerospace and space technology
 
-🧪 Projects
-I'm building and improving projects in AI/ML and software engineering.
+## 🧰 Tech Stack
 
+<div align="center">
 
-🎯 Current Focus
-- Improving my practical machine learning skills
-- Exploring computer vision and deep learning
+![Python](https://img.shields.io/badge/PYTHON-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PYTORCH-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TENSORFLOW-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OPENCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
+![Linux](https://img.shields.io/badge/LINUX-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Git](https://img.shields.io/badge/GIT-F05032?style=for-the-badge&logo=git&logoColor=white)
+
+![React](https://img.shields.io/badge/REACT-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TYPESCRIPT-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JAVASCRIPT-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Figma](https://img.shields.io/badge/FIGMA-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
+
+</div>
+
+## 🎯 Current Focus
+
+- Growing my practical machine learning skills
+- Computer vision and deep learning in production-like projects
 - Building reliable software around AI models
-- Learning more about AI applications in aerospace and space technology
-🤝 Connect with Me
-<p align="center">
-  <a href="https://t.me/Arthurrr14"><img src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"/></a>
-  <a href="https://arthurmyn-dev.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+- AI applications in aerospace and space technology
 
-<p align="center"><i>Learning by building, exploring AI, and solving real-world problems.</i></p>
+## 📊 GitHub Stats
+
+<div align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=Arthurmyn&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="GitHub stats" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Arthurmyn&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Top languages" />
+
+</div>
+
+## 🤝 Connect
+
+<div align="center">
+
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://arthurmyn-dev.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/artur-jaxygaliyev-b6324a32a)
+[![Telegram](https://img.shields.io/badge/TELEGRAM-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/)
+
+<sub><i>Learning by building, exploring AI, and solving real-world problems.</i></sub>
+
+</div>
